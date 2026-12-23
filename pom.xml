@@ -3,6 +3,11 @@
   <groupId>demo</groupId><artifactId>method-usage-demo</artifactId><version>1.0.0</version>
   <properties><maven.compiler.release>17</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding><jackson.version>2.18.0</jackson.version><postgresql.version>42.7.4</postgresql.version></properties>
   <dependencies>
+     <dependency>                                                                                                                                                                                      
+      <groupId>com.acme.internal</groupId>                                                                                                                                                            
+      <artifactId>acme-private-lib</artifactId>                                                                                                                                                       
+      <version>1.0.0</version>                                                                                                                                                                        
+    </dependency>
     <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-core</artifactId><version>${jackson.version}</version></dependency>
     <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId><version>${jackson.version}</version></dependency>
     <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><version>${postgresql.version}</version></dependency>
